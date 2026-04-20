@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+.env
+*.log
+
+# Local config — never commit real backends
+gate.config.json
+gate.digest.json
+gate.test.json
